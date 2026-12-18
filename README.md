@@ -1,19 +1,12 @@
 ## Hi there, I'm Joy 👋
 
-I'm an Operations Systems Specialist who builds workflow automations, CRM systems and AI-powered processes for service businesses.
+I'm an Operations Systems Specialist. I design workflow automations, CRM systems and AI-powered processes that help businesses cut manual work, centralise their data and run with more clarity.
 
-I'm now expanding into AI/ML Engineering and learning in public.
+I'm extending that work into AI/ML engineering, using Python and data analysis to turn operational data into practical, intelligent solutions.
 
-### What I'm working on
-- Python, Pandas, and data visualization with Seaborn and Plotly
-- Mini Store Inventory and Sales System, my Month 1 project
+My projects are here. My experience and results are on LinkedIn.
 
-### Tools I work with
-Airtable · n8n · Make · Zapier · HubSpot · GoHighLevel · OpenAI · Claude · Python
-
-### Connect with me
-LinkedIn: www.linkedin.com/in/joykasarachi-ai-automation-engineer
-
+🔗 [Connect with me on LinkedIn] www.linkedin.com/in/joykasarachi-ai-automation-engineer
 <!--
 **Jayautomates/Jayautomates** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
