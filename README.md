@@ -6,7 +6,7 @@ I'm extending that work into AI/ML engineering, using Python and data analysis t
 
 My projects are here. My experience and results are on LinkedIn.
 
-🔗 [Connect with me on LinkedIn] www.linkedin.com/in/joykasarachi-ai-automation-engineer
+🔗 Connect with me on LinkedIn: www.linkedin.com/in/joykasarachi-ai-automation-engineer
 <!--
 **Jayautomates/Jayautomates** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
